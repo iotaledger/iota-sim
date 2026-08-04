@@ -61,10 +61,8 @@ tracing = "0.1"
 real_tokio = { git = "https://github.com/MystenLabs/tokio-msim-fork.git", rev = "e17da0621796211fb005b56b620ee209cd44e23e", package = "real_tokio", features = ["full"] }
 bytes = { version = "1.7" }
 futures = { version = "0.3", features = ["async-await"] }
-mio = { version = "1.0", features = ["net"] }
+mio = { version = "1.2", features = ["net"] }
 libc = "0.2"
 
 [lints.rust]
-unexpected_cfgs = { level = "warn", check-cfg = [
-  'cfg(msim)',
-] }
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(msim)'] }
